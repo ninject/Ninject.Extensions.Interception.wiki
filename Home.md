@@ -15,4 +15,4 @@ A shorter walkthrough:
 
 ## Binaries
 * Current release: [http://code.google.com/p/ninject2/downloads/list?q=Ninject.Extensions.Interception](http://code.google.com/p/ninject2/downloads/list?q=Ninject.Extensions.Interception)
-* Latest build: http://teamcity.codebetter.com/viewLog.html?buildTypeId=bt286&buildId=lastSuccessful&tab=artifacts
+* Latest build: https://teamcity.bbv.ch/viewLog.html?buildTypeId=bt27&buildId=lastSuccessful&tab=artifacts
